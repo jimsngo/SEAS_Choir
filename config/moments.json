@@ -22,12 +22,12 @@
   {
     "moment": "Gospel_Acclamation",
     "title": "Gospel Acclamation",
-    "author": "Luke 3:4, 6",
-    "snippet": "Prepare the way of the Lord, make straight his paths; All flesh shall see the salvation of God.",
-    "txt": "data/Moments/Gospel_Acclamation/Prepare_the_way_of_the_Lord.txt",
-    "mp3": "data/Moments/Gospel_Acclamation/Prepare_the_way_of_the_Lord_Sarah_Hart.mp3",
-    "pdf": "data/Moments/Gospel_Acclamation/Prepare_the_way_of_the_Lord_Sarah_Hart.pdf",
-    "singer": ""
+    "author": "Isaiah 61:1",
+    "snippet": "The Spirit of the Lord is upon me, because he has anointed me to bring glad tidings to the poor.",
+    "txt": "data/Moments/Gospel_Acclamation/The_spirit_of_the_Lord_is_upon_me.txt",
+    "mp3": "data/Moments/Gospel_Acclamation/The_spirit_of_the_Lord_is_upon_me_Stephan.mp3",
+    "pdf": "data/Moments/Gospel_Acclamation/The_spirit_of_the_Lord_is_upon_me_Stephan.pdf",
+    "singer": "David"
   },
   {
     "moment": "Offertory",
