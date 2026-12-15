@@ -21,7 +21,7 @@
   },
   {
     "moment": "Gospel_Acclamation",
-    "title": "",
+    "title": "Gospel Acclamation",
     "author": "Luke 1:38",
     "snippet": "Behold, I am the handmaid of the Lord. May it be done to me according to your word.",
     "txt": "data/Moments/Gospel_Acclamation/Behold_I_am_the_handmaid_of_the_Lord.txt",
@@ -41,7 +41,7 @@
   },
   {
     "moment": "Communion_Antiphon",
-    "title": "",
+    "title": "LR13 - Communion Antiphon",
     "author": "Isaiah 7:14",
     "snippet": "Behold, a Virgin shall conceive and bear a son; and his name will be called Emmanuel.",
     "txt": "data/Moments/Communion_Antiphon/Behold_a_virgin_shall_conceive.txt",
