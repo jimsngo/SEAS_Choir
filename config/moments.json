@@ -53,7 +53,7 @@
     "moment": "Communion",
     "title": "Child of the poor/What child is this",
     "author": "Scott Soper/W. Chatterton Dix",
-    "snippet": "Helpless and hungry, lowly he lies, wrapped in the chill of midwinter; comes now among us, born into poverty’s embrace, new life for the world.",
+    "snippet": "Helpless and hungry, lowly he lies, wrapped in the chill of midwinter; comes now among us, born into poverty\u2019s embrace, new life for the world.",
     "txt": "data/Moments/Communion/Child_of_the_Poor_What_Child_Is_This.txt",
     "mp3": "data/Moments/Communion/Child_of_the_Poor_What_Child_Is_This.mp3",
     "pdf": "data/Moments/Communion/Child_of_the_Poor_What_Child_Is_This.pdf",
@@ -76,7 +76,7 @@
     "snippet": "Gloria! Gloria! In excelsis Deo! Gloria! Gloria! Christ the Savior Is born today!",
     "txt": "data/Moments/Recessional/Gloria_In_Excelsis_Deo.txt",
     "mp3": "data/Moments/Recessional/Gloria_In_Excelsis_Deo.wav",
-    "pdf": "data/Moments/Recessional/Gloria_In_Excelsis_Deo.pdf",
+    "pdf": "data/Moments/Recessional/Gloria_In_Excelsis_Deo_Lowered.pdf",
     "singer": ""
   },
   {
