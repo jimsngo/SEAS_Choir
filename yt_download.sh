@@ -55,7 +55,7 @@ while true; do
     echo "Saving to: $OUT_DIR/${FINAL_NAME}"
     if [[ "$fmt_choice" == "2" ]]; then
         echo "⬇️ Downloading MP4..."
-        YTDLP_CMD=(yt-dlp --no-playlist -f "bestvideo[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best" --merge-output-format mp4 -o "$OUT_TEMPLATE")
+        YTDLP_CMD=(yt-dlp --no-playlist -f "bestvideo[vcodec^=avc1][ext=mp4]+bestaudio[acodec^=mp4a][ext=m4a]/best[vcodec^=avc1][ext=mp4]/best[ext=mp4]/best" --merge-output-format mp4 -o "$OUT_TEMPLATE")
     else
         echo "⬇️ Downloading MP3..."
         YTDLP_CMD=(yt-dlp --no-playlist -x --audio-format mp3 -o "$OUT_TEMPLATE")
